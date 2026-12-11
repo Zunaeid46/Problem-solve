@@ -1,0 +1,29 @@
+/*
+Some words are too long to write repeatedly.
+Words with more than 10 characters must be abbreviated.
+The abbreviation contains the first letter, the number of middle characters, and the last letter.
+Words with 10 or fewer characters remain unchanged.
+*/
+#include <stdio.h>
+#include <string.h>
+int main()
+{
+    int n,i,length;
+    char word[101];
+
+    scanf("%d",&n);
+
+    for(i=1;i<=n;i++)
+    {
+        scanf("%s",&word);
+        length=strlen(word);
+        if(length>10)
+        {
+            printf("%c%d%c\n",word[0],length-2,word[length-1]);
+        }
+        else
+        {
+            printf("%s\n",word);
+        }
+    }
+}
