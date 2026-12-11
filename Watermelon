@@ -1,0 +1,21 @@
+/*
+Pete and Billy bought a watermelon weighing w kilos.
+They want to divide it into two parts, each weighing an even number of kilos.
+The two parts do not have to be equal, but both must have positive weight.
+Determine whether such a division is possible.
+*/
+#include<stdio.h>
+int main()
+{
+    int n;
+    scanf("%d",&n);
+
+    if(n>2&&n%2==0)
+    {
+        printf("Yes");
+    }
+    else
+    {
+        printf("No");
+    }
+}
