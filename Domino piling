@@ -1,0 +1,20 @@
+/*
+Problem: A. Domino piling
+
+Given an M x N board and 2 x 1 dominoes.
+Each domino covers 2 squares.
+Find the maximum number of dominoes
+that can be placed without overlapping.
+
+Input: Two integers M and N.
+Output: Maximum number of dominoes.
+*/
+
+#include <stdio.h>
+int main()
+{
+    int m, n;
+    scanf("%d %d", &m, &n);
+    printf("%d\n", (m * n) / 2);
+}
+
