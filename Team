@@ -1,0 +1,22 @@
+/*
+Three friends, Petya, Vasya, and Tonya, participate in a programming contest.
+They will solve a problem if at least two of them are sure about its solution.
+Given their opinions for each problem, determine how many problems they will solve.
+*/
+#include<stdio.h>
+int main()
+{
+    int i,n,p,v,t,count=0;
+    scanf("%d",&n);
+    for(i=1;i<=n;i++)
+    {
+        scanf("%d%d%d",&p,&v,&t);
+        if(p+v+t>=2)
+        {
+            count++;
+        }
+
+    }
+    printf("%d",count);
+
+}
