@@ -1,0 +1,11 @@
+//print output using puts
+
+#include<stdio.h>
+int main()
+{
+    char name[20];
+    printf("Input : ");
+    gets(name);
+
+    puts(name);
+}
