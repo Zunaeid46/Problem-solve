@@ -1,0 +1,12 @@
+#include<stdio.h>
+#include<string.h>
+int main()
+{
+    char name[20]="Azharul Islam";
+    char name1[20]="Zunaeid";
+
+    strcat(name,name1);
+
+    printf(name);
+    printf(name1);
+}
